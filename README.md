@@ -5,6 +5,7 @@ Contribute your own projects to be considered for inclusion!
 
 # Libraries
 * [Langfuse](libraries/langfuse/README.md)
+* [Opik](libraries/opik/README.md)
 * [ZenML](libraries/zenml/README.md)
 * [MindsDB](libraries/mindsdb/README.md)
 * [FlowiseAI](libraries/flowiseai/README.md)
